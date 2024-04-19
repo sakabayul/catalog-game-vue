@@ -10,7 +10,7 @@ export default defineConfig({
     vue(),
     vueJsx(),
   ],
-  base: "",
+  base: "/catalog-game-vue",
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))

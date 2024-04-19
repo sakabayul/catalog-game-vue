@@ -57,7 +57,7 @@ export default {
           id: 1,
           image: 'assets/image/img1.jpg',
           author: 'RIOT GAMES',
-          title: 'VALORANTT',
+          title: 'VALORANT',
           topic: 'Free to Play',
           description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
               diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
@@ -245,7 +245,7 @@ a {
 .thumbnail {
   position: absolute;
   bottom: 50px;
-  left: 50%;
+  left: 60%;
   width: max-content;
   z-index: 100;
   display: flex;
@@ -311,7 +311,6 @@ a {
 }
 
 /* animation text in first item */
-
 .carousel .list .item:nth-child(1) .content .author,
 .carousel .list .item:nth-child(1) .content .title,
 .carousel .list .item:nth-child(1) .content .topic,
@@ -347,7 +346,7 @@ a {
   height: 220px;
   position: absolute;
   bottom: 50px;
-  left: 50%;
+  left: 60%;
   border-radius: 30px;
   animation: showImage 0.5s linear 1 forwards;
 }
@@ -426,7 +425,7 @@ a {
     width: 150px;
     height: 220px;
     bottom: 50px;
-    left: 50%;
+    left: 60%;
     border-radius: 20px;
   }
 }

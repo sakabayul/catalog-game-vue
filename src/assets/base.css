@@ -11,8 +11,12 @@
 
 body {
   margin: 0;
-  background-color: #000;
+  background-color: #041020;
   color: #eee;
   font-family: Poppins;
   font-size: 12px;
+}
+
+a {
+  text-decoration: none;
 }

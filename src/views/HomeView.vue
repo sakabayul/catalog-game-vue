@@ -1,9 +1,17 @@
 <script setup>
 import HeaderCarousel from '@/components/HeaderCarousel.vue'
 import HeaderCarouselMobile from '@/components/HeaderCarouselMobile.vue'
+import NavigationBar from '@/components/NavigationBar.vue'
 </script>
 
 <template>
+  <!-- Navigation Start -->
+  <div class="desktop">
+    <NavigationBar />
+  </div>
+  <div class="mobile"></div>
+  <!-- Navigation End -->
+
   <!-- Header Start -->
   <div class="desktop">
     <HeaderCarousel />
@@ -14,6 +22,7 @@ import HeaderCarouselMobile from '@/components/HeaderCarouselMobile.vue'
   <!-- Header End -->
 </template>
 
+<!-- Style Header Carousel Desktop & Mobile -->
 <style scoped>
 .mobile {
   display: none;
@@ -27,3 +36,6 @@ import HeaderCarouselMobile from '@/components/HeaderCarouselMobile.vue'
   }
 }
 </style>
+
+<!-- Style Navigation Desktop & Mobile -->
+<style scoped></style>

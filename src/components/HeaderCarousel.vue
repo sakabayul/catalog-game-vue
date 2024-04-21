@@ -55,7 +55,7 @@ export default {
       carouselData: [
         {
           id: 1,
-          image: 'assets/image/img1.jpg',
+          image: 'assets/image/carousel/img1.jpg',
           author: 'RIOT GAMES',
           title: 'VALORANT',
           topic: 'Free to Play',
@@ -69,7 +69,7 @@ export default {
         },
         {
           id: 2,
-          image: 'assets/image/img2.jpg',
+          image: 'assets/image/carousel/img2.jpg',
           author: 'RIOT GAMES',
           title: 'VALORANT',
           topic: 'Free to Play',
@@ -83,7 +83,7 @@ export default {
         },
         {
           id: 3,
-          image: 'assets/image/img3.jpg',
+          image: 'assets/image/carousel/img3.jpg',
           author: 'RIOT GAMES',
           title: 'VALORANT',
           topic: 'Free to Play',
@@ -97,7 +97,7 @@ export default {
         },
         {
           id: 4,
-          image: 'assets/image/img4.jpg',
+          image: 'assets/image/carousel/img4.jpg',
           author: 'RIOT GAMES',
           title: 'VALORANT',
           topic: 'Free to Play',
@@ -162,9 +162,6 @@ export default {
 </script>
 
 <style scoped>
-a {
-  text-decoration: none;
-}
 /* carousel */
 .carousel {
   height: 100vh;

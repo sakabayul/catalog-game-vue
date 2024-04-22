@@ -10,7 +10,8 @@
           <div class="des">{{ item.description }}</div>
           <div class="buttons">
             <a :href="item.downloadLink">DOWNLOAD</a>
-            <a :href="item.seeMoreLink">SEE MORE</a>
+            <RouterLink to="/about">SEE MORE</RouterLink>
+            <!-- <a :href="item.seeMoreLink">SEE MORE</a> -->
           </div>
         </div>
       </el-carousel-item>

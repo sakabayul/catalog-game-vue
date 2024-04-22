@@ -109,7 +109,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid white;
+  border: 1px solid #eee;
   width: 100%;
   height: 2.5rem;
   background-color: #ff4655;
@@ -126,7 +126,7 @@
   border-width: 0 var(--signIn_bottomLeftTriangleSideLength)
     var(--signIn_bottomLeftTriangleSideLength) 0;
   border-style: solid;
-  border-color: transparent transparent white transparent;
+  border-color: transparent transparent #eee transparent;
   transition-timing-function: ease-in-out;
   transition-duration: 0.2s;
 }
@@ -188,7 +188,7 @@
 
 .signInButtonText {
   margin: auto 0;
-  color: white;
+  color: #eee;
   font-size: 0.875rem;
   line-height: 1.25rem;
   font-weight: 700;

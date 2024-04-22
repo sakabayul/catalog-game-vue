@@ -1,5 +1,7 @@
 <script setup>
-import CardExclusive from './CardExclusive.vue'
+import CardExclusive from './cards/CardExclusive.vue'
+import CardCategorie from './cards/CardCategory.vue'
+import CardStandar from './cards/CardStandar.vue'
 </script>
 
 <template>
@@ -35,7 +37,25 @@ import CardExclusive from './CardExclusive.vue'
 
       <!-- Main Cards Exclusive -->
       <section>
+        <hr />
+        <!-- Section Main Character -->
+        <h2>MAIN CHARACTER</h2>
         <CardExclusive />
+
+        <hr />
+        <!-- Section Category -->
+        <h2>CATEGORY</h2>
+        <CardCategorie />
+
+        <hr />
+        <!-- Section Popular Character -->
+        <h2>POPULAR CHARACTER</h2>
+        <CardStandar />
+
+        <hr />
+        <!-- Section New Character -->
+        <h2>NEW CHARACTER</h2>
+        <CardStandar />
       </section>
     </main>
   </div>
@@ -93,6 +113,16 @@ main {
     }
     h1 {
       font-size: 3.5rem;
+    }
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    hr {
+      border: 1px rgba(255, 255, 255, 0.26) solid;
     }
   }
 }

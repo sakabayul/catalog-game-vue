@@ -1,7 +1,7 @@
 <script setup>
-import HeaderCarousel from '@/components/HeaderCarousel.vue'
-import HeaderCarouselMobile from '@/components/HeaderCarouselMobile.vue'
-import NavigationBar from '@/components/NavigationBar.vue'
+import HeaderCarousel from '@/components/headers/HeaderCarousel.vue'
+import HeaderCarouselMobile from '@/components/headers/HeaderCarouselMobile.vue'
+import NavigationBar from '@/components/navigations/NavigationBar.vue'
 </script>
 
 <template>

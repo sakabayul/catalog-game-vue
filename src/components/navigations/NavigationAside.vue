@@ -8,35 +8,35 @@
     <div class="menu">
       <div class="icon">
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">FORUM</RouterLink>
         </div>
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">ESPORTS</RouterLink>
         </div>
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">PROMOTIONS</RouterLink>
         </div>
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">BLOG</RouterLink>
         </div>
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">TOP PLAYERS</RouterLink>
         </div>
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">GAME GUIDE</RouterLink>
         </div>
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">SPORTSBOOK</RouterLink>
         </div>
       </div>
     </div>
     <div class="second-menu">
       <div class="icon">
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">SPONSORSHIPS</RouterLink>
         </div>
         <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ICON</RouterLink>
+          <RouterLink to="/about" class="signInButtonText">HELP CENTER</RouterLink>
         </div>
       </div>
     </div>

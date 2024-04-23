@@ -1,6 +1,7 @@
 <script setup>
 import NavigationAside from '@/components/navigations/NavigationAside.vue'
-import MainCatalog from '@/components/MainCatalog.vue'
+import MainPage from '@/components/MainPage.vue'
+import MainFooter from '@/components/MainFooter.vue'
 </script>
 
 <template>
@@ -9,11 +10,13 @@ import MainCatalog from '@/components/MainCatalog.vue'
       <NavigationAside />
     </aside>
     <main class="main-content">
-      <MainCatalog />
+      <MainPage />
     </main>
   </div>
+  <MainFooter />
 </template>
 
+<!-- Style Custome -->
 <style scoped>
 .container {
   display: flex;

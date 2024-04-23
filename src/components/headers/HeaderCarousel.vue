@@ -14,7 +14,8 @@
             <div class="des">{{ slide.description }}</div>
             <div class="buttons">
               <a :href="slide.downloadLink">DOWNLOAD</a>
-              <a :href="slide.seeMoreLink">SEE MORE</a>
+              <!-- <a :href="slide.seeMoreLink">SEE MORE</a> -->
+              <RouterLink to="/about">SEE MORE</RouterLink>
             </div>
           </div>
         </div>

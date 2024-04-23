@@ -2,6 +2,7 @@
 import CardExclusive from './cards/CardExclusive.vue'
 import CardCategorie from './cards/CardCategory.vue'
 import CardStandar from './cards/CardStandar.vue'
+// import MainList from '@/components/MainList.vue'
 </script>
 
 <template>
@@ -37,7 +38,6 @@ import CardStandar from './cards/CardStandar.vue'
 
       <!-- Main Cards Exclusive -->
       <section>
-        <hr />
         <!-- Section Main Character -->
         <h2>MAIN CHARACTER</h2>
         <CardExclusive />
@@ -56,6 +56,11 @@ import CardStandar from './cards/CardStandar.vue'
         <!-- Section New Character -->
         <h2>NEW CHARACTER</h2>
         <CardStandar />
+
+        <!-- <hr /> -->
+        <!-- Section New Character -->
+        <!-- <h2>NEW CHARACTER</h2> -->
+        <!-- <MainList /> -->
       </section>
     </main>
   </div>

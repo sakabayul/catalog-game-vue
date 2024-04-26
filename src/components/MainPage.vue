@@ -1,4 +1,6 @@
 <script setup>
+import NavigationMobile from './navigations/NavigationMobile.vue'
+import BannerAds from './BannerAds.vue'
 import CardExclusive from './cards/CardExclusive.vue'
 import CardCategorie from './cards/CardCategory.vue'
 import CardStandar from './cards/CardStandar.vue'
@@ -6,41 +8,57 @@ import CardStandar from './cards/CardStandar.vue'
 </script>
 
 <template>
+  <el-backtop
+    :right="100"
+    :bottom="100"
+    style="color: #041020; background-color: #ff4655; z-index: 1000"
+  />
+  <div class="mobile nav-mobile">
+    <NavigationMobile />
+  </div>
   <div class="container">
-    <!-- Navigation Button -->
-    <nav class="desktop">
-      <div class="left">
-        <div class="button-borders">
-          <button class="primary-button">TOP UP</button>
+    <div class="container-grid">
+      <!-- Navigation Button -->
+      <nav>
+        <div class="left">
+          <div class="button-borders">
+            <button class="primary-button">TOP UP</button>
+          </div>
+          <div class="button-borders">
+            <button class="primary-button">SHOP</button>
+          </div>
+          <div class="button-borders mobile">
+            <button class="primary-button">SIGN IN</button>
+          </div>
         </div>
-        <div class="button-borders">
-          <button class="primary-button">ESPORT</button>
+        <div class="right">
+          <div class="button-borders">
+            <button class="primary-button">SIGN IN</button>
+          </div>
+          <div class="button-borders">
+            <button class="primary-button">SIGN UP</button>
+          </div>
         </div>
+      </nav>
+
+      <!-- Main Header -->
+      <div class="benner">
+        <BannerAds />
       </div>
-      <div class="right">
-        <div class="button-borders">
-          <button class="primary-button">SIGN IN</button>
-        </div>
-        <div class="button-borders">
-          <button class="primary-button">SIGN UP</button>
-        </div>
-      </div>
-    </nav>
+    </div>
 
     <!-- Main Content Container -->
     <main>
-      <!-- Main Header -->
-      <header>
-        <h4>SIGN UP <span>GET</span> REWARD</h4>
-        <h1>UP TO <span>20.000</span></h1>
-        <button class="btn">SING UP NOW</button>
-      </header>
-
       <!-- Main Cards Exclusive -->
       <section>
         <!-- Section Main Character -->
         <h2>MAIN CHARACTER</h2>
         <CardExclusive />
+
+        <hr />
+        <!-- Section New Character -->
+        <h2>NEW CHARACTER</h2>
+        <CardStandar :carouselData="newCharacterData" />
 
         <hr />
         <!-- Section Category -->
@@ -50,12 +68,8 @@ import CardStandar from './cards/CardStandar.vue'
         <hr />
         <!-- Section Popular Character -->
         <h2>POPULAR CHARACTER</h2>
-        <CardStandar />
-
-        <hr />
-        <!-- Section New Character -->
-        <h2>NEW CHARACTER</h2>
-        <CardStandar />
+        <CardStandar :carouselData="popularCharacterData" />
+        <BannerAds />
 
         <!-- <hr /> -->
         <!-- Section New Character -->
@@ -66,8 +80,112 @@ import CardStandar from './cards/CardStandar.vue'
   </div>
 </template>
 
+<script>
+export default {
+  components: {
+    CardStandar // Daftarkan component
+  },
+  data() {
+    return {
+      carouselData: [
+        {
+          id: 1,
+          image: 'assets/image/carousel/img1.jpg',
+          author: 'RIOT GAMES',
+          title: 'VALORANT',
+          topic: 'Free to Play',
+          use: 42310,
+          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
+          diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
+          nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
+          akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
+          Pengembangan permainan dimulai pada 2014.`,
+          downloadLink: '',
+          seeMoreLink: ''
+        },
+        {
+          id: 2,
+          image: 'assets/image/carousel/img2.jpg',
+          author: 'RIOT GAMES',
+          title: 'VALORANT',
+          topic: 'Free to Play',
+          use: 40123,
+          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
+          diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
+          nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
+          akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
+          Pengembangan permainan dimulai pada 2014.`,
+          downloadLink: '',
+          seeMoreLink: ''
+        },
+        {
+          id: 3,
+          image: 'assets/image/carousel/img3.jpg',
+          author: 'RIOT GAMES',
+          title: 'VALORANT',
+          topic: 'Free to Play',
+          use: 39432,
+          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
+          diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
+          nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
+          akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
+          Pengembangan permainan dimulai pada 2014.`,
+          downloadLink: '',
+          seeMoreLink: ''
+        },
+        {
+          id: 4,
+          image: 'assets/image/carousel/img4.jpg',
+          author: 'RIOT GAMES',
+          title: 'VALORANT',
+          topic: 'Free to Play',
+          use: 44759,
+          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
+          diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
+          nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
+          akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
+          Pengembangan permainan dimulai pada 2014.`,
+          downloadLink: '',
+          seeMoreLink: ''
+        },
+        {
+          id: 5,
+          image: 'assets/image/carousel/img5.jpg',
+          author: 'RIOT GAMES',
+          title: 'VALORANT',
+          topic: 'Free to Play',
+          use: 42410,
+          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
+          diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
+          kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
+          akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
+          Pengembangan permainan dimulai pada 2014.`,
+          downloadLink: '',
+          seeMoreLink: ''
+        }
+      ]
+    }
+  },
+  computed: {
+    newCharacterData() {
+      const sortedData = [...this.carouselData] // Buat salinan
+      sortedData.sort((a, b) => b.id - a.id)
+      return sortedData
+    },
+    popularCharacterData() {
+      const sortedData = [...this.carouselData] // Buat salinan
+      sortedData.sort((a, b) => b.use - a.use)
+      return sortedData
+    }
+  }
+}
+</script>
+
 <!-- Style Custome -->
 <style scoped>
+.mobile {
+  display: none;
+}
 .container {
   display: flex;
   flex-direction: column;
@@ -75,6 +193,7 @@ import CardStandar from './cards/CardStandar.vue'
 }
 /* Navigation Button */
 nav {
+  grid-area: navbar;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -91,35 +210,16 @@ nav {
   }
 }
 
+.banner {
+  grid-area: banner;
+}
+
 /* Main Content */
 main {
   display: flex;
   flex-direction: column;
   gap: 30px;
   width: 100%;
-
-  header {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    width: 100%;
-    height: 300px;
-    padding: 40px;
-    background-color: #ff4655;
-
-    span {
-      color: #0e1822;
-    }
-
-    h4 {
-      font-size: 1.2rem;
-    }
-    h1 {
-      font-size: 3.5rem;
-    }
-  }
 
   section {
     display: flex;
@@ -139,6 +239,23 @@ main {
   }
   .mobile {
     display: block;
+  }
+  .container-grid {
+    display: grid;
+    grid-template-areas:
+      'banner'
+      'navbar';
+  }
+  nav {
+    flex-wrap: wrap;
+
+    .left {
+      width: 100%;
+      justify-content: center;
+    }
+    .right {
+      display: none;
+    }
   }
 }
 </style>
@@ -212,78 +329,29 @@ main {
 .button-borders:before {
   content: '';
   position: absolute;
-  width: calc(100% + 0.5em);
+  width: calc(100% + 0.7em);
   height: 50%;
-  left: -0.3em;
+  left: -0.4em;
   top: -0.3em;
-  border: 1px solid #0e1822;
+  border: 1px solid #eee;
   border-bottom: 0px;
-  /* opacity: 0.3; */
+  opacity: 0.5;
 }
 
 .button-borders:after {
   content: '';
   position: absolute;
-  width: calc(100% + 0.5em);
+  width: calc(100% + 0.7em);
   height: 50%;
-  left: -0.3em;
+  left: -0.4em;
   bottom: -0.3em;
-  border: 1px solid #0e1822;
+  border: 1px solid #eee;
   border-top: 0px;
-  /* opacity: 0.3; */
+  opacity: 0.5;
   z-index: 0;
 }
 
 .shape {
   fill: #0e1822;
-}
-
-/* Button 2 */
-/*bg*/
-/*txt*/
-/*success*/
-.btn {
-  cursor: pointer;
-  padding: 0.8em 1.8em;
-  border: 2px solid #0e1822;
-  position: relative;
-  overflow: hidden;
-  background-color: transparent;
-  text-align: center;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-transform: uppercase;
-  font-size: 16px;
-  -webkit-transition: 0.3s;
-  transition: 0.3s;
-  z-index: 1;
-  font-family: inherit;
-  color: #0e1822;
-}
-
-.btn::before {
-  content: '';
-  width: 0;
-  height: 300%;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  -webkit-transform: translate(-50%, -50%) rotate(45deg);
-  -ms-transform: translate(-50%, -50%) rotate(45deg);
-  transform: translate(-50%, -50%) rotate(45deg);
-  background: #0e1822;
-  -webkit-transition: 0.5s ease;
-  transition: 0.5s ease;
-  display: block;
-  z-index: -1;
-}
-
-.btn:hover::before {
-  width: 105%;
-}
-
-.btn:hover {
-  color: #ffffff;
 }
 </style>

@@ -6,37 +6,89 @@
       </RouterLink>
     </div>
     <div class="menu">
-      <div class="icon">
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">FORUM</RouterLink>
+      <div class="icon-group">
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> favorite </span>
+            </div>
+            <span>FORUM</span>
+          </RouterLink>
         </div>
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">ESPORTS</RouterLink>
+
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> star </span>
+            </div>
+            <span>ESPORTS</span>
+          </RouterLink>
         </div>
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">PROMOTIONS</RouterLink>
+
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> favorite </span>
+            </div>
+            <span>PROMOTIONS</span>
+          </RouterLink>
         </div>
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">BLOG</RouterLink>
+
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> star </span>
+            </div>
+            <span>BLOG</span>
+          </RouterLink>
         </div>
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">TOP PLAYERS</RouterLink>
+
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> favorite </span>
+            </div>
+            <span>TOP PLAYERS</span>
+          </RouterLink>
         </div>
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">GAME GUIDE</RouterLink>
+
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> star </span>
+            </div>
+            <span>GAME GUIDE</span>
+          </RouterLink>
         </div>
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">SPORTSBOOK</RouterLink>
+
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> favorite </span>
+            </div>
+            <span>SPORTSBOOK</span>
+          </RouterLink>
         </div>
       </div>
     </div>
     <div class="second-menu">
-      <div class="icon">
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">SPONSORSHIPS</RouterLink>
+      <div class="icon-group">
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> star </span>
+            </div>
+            <span>SPONSOR</span>
+          </RouterLink>
         </div>
-        <div tabindex="0" class="signInButton">
-          <RouterLink to="/about" class="signInButtonText">HELP CENTER</RouterLink>
+
+        <div class="icon">
+          <RouterLink to="/about">
+            <div tabindex="0" class="signInButton">
+              <span class="material-symbols-outlined signInButtonText"> star </span>
+            </div>
+            <span>HELP CENTER</span>
+          </RouterLink>
         </div>
       </div>
     </div>
@@ -71,11 +123,11 @@
   clip-path: polygon(200px 0, 100% 20px, 100% 100%, 0 100%, 0 0);
   background-color: #1e2535;
 
-  .icon {
+  .icon-group {
     display: flex;
     flex-direction: column;
-    gap: 10px;
     margin: 25px;
+    gap: 10px;
   }
 }
 .second-menu {
@@ -85,11 +137,10 @@
   clip-path: polygon(100% 0, 100% 115px, 200px 100%, 0 100%, 0 0);
   background-color: #1e2535;
 
-  .icon {
+  .icon-group {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    /* margin: 25px; */
   }
 }
 </style>
@@ -97,10 +148,21 @@
 <!-- Icon Button -->
 <style scoped>
 /* Note that you only needs to edit the config to customize the button! */
+.icon a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #eee;
 
+  &:hover {
+    color: #ff4655;
+  }
+}
 .signInButton {
   /* Config start */
-  --signIn_width: 10.3rem;
+  --signIn_width: 2rem;
   --signIn_height: 2.5rem;
   --signIn_bottomLeftTriangleSideLength: 1rem;
   --signIn_topRightTriangleSideLength: 0.9rem;
@@ -110,9 +172,9 @@
   justify-content: center;
   align-items: center;
   border: 1px solid #eee;
-  width: 100%;
-  height: 2.5rem;
-  background-color: #ff4655;
+  width: 40px;
+  height: 40px;
+  background-color: #ffffff00;
   overflow: hidden;
 }
 
@@ -148,7 +210,7 @@
   cursor: pointer;
 }
 
-.signInButton:hover::before {
+.icon:hover .signInButton::before {
   --signIn_bottomLeftTriangleSideLength: calc(
     var(--signIn_width) + var(--signIn_height) - var(--signIn_topRightTriangleSideLength) +
       (var(--signIn_topRightTriangleSideLength) * 0.3)
@@ -178,18 +240,18 @@
     rotate(45deg);
 }
 
-.signInButton:hover > .signInButtonText {
+.icon:hover .signInButton > .signInButtonText {
   color: black;
 }
 
-.signInButton:focus-visible > .signInButtonText {
+.icon:focus-visible .signInButton > .signInButtonText {
   color: black;
 }
 
 .signInButtonText {
   margin: auto 0;
   color: #eee;
-  font-size: 0.875rem;
+  font-size: 1.3rem;
   line-height: 1.25rem;
   font-weight: 700;
   text-align: center;

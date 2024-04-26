@@ -15,7 +15,7 @@
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit a maxime ad culpa
               ratione ducimus
             </p>
-            <div class="button-borders">
+            <div class="button-borders button-borders1">
               <button class="primary-button changecolor1">MORE INFO</button>
             </div>
           </div>
@@ -39,7 +39,7 @@
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit a maxime ad culpa
               ratione ducimus
             </p>
-            <div class="button-borders">
+            <div class="button-borders button-borders1">
               <button class="primary-button changecolor1">MORE INFO</button>
             </div>
           </div>
@@ -83,14 +83,17 @@
       width: 100%;
 
       .title {
+        font-family: 'Valorant', sans-serif;
         width: 130px;
         padding: 0 20px;
         margin-top: 20px;
         color: white;
+        clip-path: polygon(100% 0, 100% 0, 100px 100%, 0 100%, 0 0);
         background-color: #ff4655;
 
         h2 {
           font-size: 1.5rem;
+          padding-top: 5px;
         }
       }
       .description {
@@ -103,7 +106,7 @@
 
       img {
         width: 100%;
-        min-width: 200px;
+        min-height: 220px;
         object-fit: cover;
       }
     }
@@ -141,15 +144,16 @@
   width: 100%;
   text-align: center;
   transition: 0.7s ease-in-out;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 531.28 200'%3E%3Cdefs%3E%3Cstyle%3E .shape %7B fill: %236eff4a /* fill: %230E1822; */ %7D %3C/style%3E%3C/defs%3E%3Cg id='Layer_2' data-name='Layer 2'%3E%3Cg id='Layer_1-2' data-name='Layer 1'%3E%3Cpolygon class='shape' points='415.81 200 0 200 115.47 0 531.28 0 415.81 200' /%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 531.28 200'%3E%3Cdefs%3E%3Cstyle%3E .shape %7B fill: %23ff8800 /* fill: %230E1822; */ %7D %3C/style%3E%3C/defs%3E%3Cg id='Layer_2' data-name='Layer 2'%3E%3Cg id='Layer_1-2' data-name='Layer 1'%3E%3Cpolygon class='shape' points='415.81 200 0 200 115.47 0 531.28 0 415.81 200' /%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A");
   background-color: #1e2535;
 }
 .changecolor2:hover {
   color: #041020;
 }
+
 .primary-button {
-  font-family: 'Ropa Sans', sans-serif;
-  /* font-family: 'Valorant', sans-serif; */
+  /* font-family: 'Ropa Sans', sans-serif; */
+  font-family: 'Valorant', sans-serif;
   color: rgb(221, 221, 221);
   cursor: pointer;
   font-size: 13px;
@@ -202,32 +206,37 @@
 .button-borders:before {
   content: '';
   position: absolute;
-  width: calc(100% + 0.5em);
+  width: calc(100% + 0.7em);
   height: 50%;
-  left: -0.3em;
+  left: -0.4em;
   top: -0.3em;
-  border: 1px solid #0e1822;
-  border-bottom: 0px;
-  /* opacity: 0.3; */
+  opacity: 0.5;
 }
+
 .button-borders:after {
   content: '';
   position: absolute;
-  width: calc(100% + 0.5em);
+  width: calc(100% + 0.7em);
   height: 50%;
-  left: -0.3em;
+  left: -0.4em;
   bottom: -0.3em;
-  border: 1px solid #0e1822;
-  border-top: 0px;
-  /* opacity: 0.3; */
+  opacity: 0.5;
   z-index: 0;
 }
-.shape {
-  fill: #0e1822;
+.button-borders1:before {
+  border: 1px solid #eee;
+  border-bottom: 0px;
 }
-
+.button-borders1:after {
+  border: 1px solid #eee;
+  border-top: 0px;
+}
 .button-borders2 {
   width: 100%;
   background-color: red;
+  border: none;
+}
+.shape {
+  fill: #0e1822;
 }
 </style>

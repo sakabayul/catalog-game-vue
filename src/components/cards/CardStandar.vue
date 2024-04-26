@@ -19,80 +19,11 @@
 
 <script>
 export default {
-  data() {
-    return {
-      carouselData: [
-        {
-          id: 1,
-          image: 'assets/image/carousel/img1.jpg',
-          author: 'RIOT GAMES',
-          title: 'VALORANT',
-          topic: 'Free to Play',
-          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
-              diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
-              nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
-              akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
-              Pengembangan permainan dimulai pada 2014.`,
-          downloadLink: '',
-          seeMoreLink: ''
-        },
-        {
-          id: 2,
-          image: 'assets/image/carousel/img2.jpg',
-          author: 'RIOT GAMES',
-          title: 'VALORANT',
-          topic: 'Free to Play',
-          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
-              diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
-              nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
-              akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
-              Pengembangan permainan dimulai pada 2014.`,
-          downloadLink: '',
-          seeMoreLink: ''
-        },
-        {
-          id: 3,
-          image: 'assets/image/carousel/img3.jpg',
-          author: 'RIOT GAMES',
-          title: 'VALORANT',
-          topic: 'Free to Play',
-          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
-              diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
-              nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
-              akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
-              Pengembangan permainan dimulai pada 2014.`,
-          downloadLink: '',
-          seeMoreLink: ''
-        },
-        {
-          id: 4,
-          image: 'assets/image/carousel/img4.jpg',
-          author: 'RIOT GAMES',
-          title: 'VALORANT',
-          topic: 'Free to Play',
-          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
-              diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
-              nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
-              akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
-              Pengembangan permainan dimulai pada 2014.`,
-          downloadLink: '',
-          seeMoreLink: ''
-        },
-        {
-          id: 5,
-          image: 'assets/image/carousel/img1.jpg',
-          author: 'RIOT GAMES',
-          title: 'VALORANT',
-          topic: 'Free to Play',
-          description: `Valorant adalah permainan video POP taktis multipemain gratis yang dikembangkan dan
-              diterbitkan oleh Riot Games, untuk Microsoft Windows. Pertama kali menggoda dengan
-              nama kode Project A pada Oktober 2019, permainan memulai periode beta tertutup dengan
-              akses terbatas pada 7 April 2020, diikuti dengan perilisan resmi pada 2 Juni 2020.
-              Pengembangan permainan dimulai pada 2014.`,
-          downloadLink: '',
-          seeMoreLink: ''
-        }
-      ]
+  props: {
+    // Tambahkan props di sini
+    carouselData: {
+      type: Array,
+      required: true
     }
   }
 }
@@ -150,7 +81,7 @@ export default {
 
   .card:hover {
     img {
-      filter: blur(2px);
+      filter: blur(5px);
       transition: 0.5s all;
     }
     .description .hidden {
